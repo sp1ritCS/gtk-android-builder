@@ -47,6 +47,9 @@ introspection = 'disabled'
 docs = 'disabled'
 utilities = 'disabled'
 
+[fontconfig:project options]
+nls = 'disabled'
+
 [gdk-pixbuf:project options]
 builtin_loaders = ['all']
 glycin = 'disabled'
