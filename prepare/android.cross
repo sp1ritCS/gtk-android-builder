@@ -66,6 +66,7 @@ docs = 'disabled'
 utilities = 'disabled'
 
 [fontconfig:project options]
+nls = 'disabled'
 tests = 'disabled'
 tools = 'disabled'
 
