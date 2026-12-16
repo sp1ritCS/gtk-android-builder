@@ -59,6 +59,9 @@ tests = 'disabled'
 bin = false
 tests = false
 
+[freetype2:built-in options]
+optimization = '3'
+
 [harfbuzz:project options]
 tests = 'disabled'
 introspection = 'disabled'
