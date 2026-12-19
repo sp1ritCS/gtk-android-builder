@@ -89,6 +89,17 @@
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>
+				<xs:element name="permissions" minOccurs="0">
+					<xs:complexType>
+						<xs:choice maxOccurs="unbounded">
+							<xs:element name="permission" minOccurs="0" maxOccurs="unbounded">
+								<xs:complexType>
+									<xs:attribute name="name" type="xs:string"/>
+								</xs:complexType>
+							</xs:element>
+						</xs:choice>
+					</xs:complexType>
+				</xs:element>
 				<xs:element name="build">
 					<xs:complexType>
 						<xs:all>
