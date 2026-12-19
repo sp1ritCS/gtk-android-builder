@@ -56,6 +56,9 @@ To then build the application, follow these steps:
 		<fontconfig/>
 		<gtk/>
 	</dependencies>
+	<permissions>
+		<permission name="android.permission.READ_CALENDAR"/>
+	</permissions>
 	<build target="{the meson target name}">
 		<architectures>
 			<arch>aarch64</arch>

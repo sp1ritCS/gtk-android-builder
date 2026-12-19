@@ -17,11 +17,14 @@
 		<manifest>
 			<uses-permission android:name="android.permission.REORDER_TASKS"/>
 			<xsl:if test="pw:metainfo/meta:component/meta:requires[meta:internet='always' or meta:internet='first-run']
-			            | pw:metainfo/meta:component/meta:recommends[meta:internet='always' or meta:internet='first-run']
-			            | pw:metainfo/meta:component/meta:suggests[meta:internet='always' or meta:internet='first-run' or meta:internet='offline-only']">
+						| pw:metainfo/meta:component/meta:recommends[meta:internet='always' or meta:internet='first-run']
+						| pw:metainfo/meta:component/meta:suggests[meta:internet='always' or meta:internet='first-run' or meta:internet='offline-only']">
 				<uses-permission android:name="android.permission.INTERNET"/>
 				<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 			</xsl:if>
+			<xsl:for-each select="pw:permissions/pw:permission">
+				<uses-permission android:name="{@name}"/>
+			</xsl:for-each>
 
 			<application
 				android:name="org.gtk.android.RuntimeApplication"
